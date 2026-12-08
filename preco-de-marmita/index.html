@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preço de marmita: direto ou no app de entrega</title>
+<meta name="description" content="Calcule o custo por marmita e o preço de venda direta e no aplicativo de entrega, com a fórmula que desconta a taxa. Taxas citadas são só exemplos.">
+<link rel="canonical" href="https://fichinha-app.github.io/preco-de-marmita/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#c2410c">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Planilha Fichinha">
+<meta property="og:title" content="Preço de marmita: direto ou no app de entrega">
+<meta property="og:description" content="Calcule o custo por marmita e o preço de venda direta e no aplicativo de entrega, com a fórmula que desconta a taxa. Taxas citadas são só exemplos.">
+<meta property="og:url" content="https://fichinha-app.github.io/preco-de-marmita/">
+<meta property="og:image" content="https://fichinha-app.github.io/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Preço de marmita: direto ou no app de entrega">
+<meta name="twitter:description" content="Calcule o custo por marmita e o preço de venda direta e no aplicativo de entrega, com a fórmula que desconta a taxa. Taxas citadas são só exemplos.">
+<meta name="twitter:image" content="https://fichinha-app.github.io/capa.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Preço de marmita: direto ou no app de entrega", "description": "Calcule o custo por marmita e o preço de venda direta e no aplicativo de entrega, com a fórmula que desconta a taxa. Taxas citadas são só exemplos.", "inLanguage": "pt-BR", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "mainEntityOfPage": "https://fichinha-app.github.io/preco-de-marmita/", "image": "https://fichinha-app.github.io/capa.png", "author": {"@type": "Organization", "name": "Planilha Fichinha", "url": "https://fichinha-app.github.io/"}, "publisher": {"@type": "Organization", "name": "Planilha Fichinha", "url": "https://fichinha-app.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "HowTo", "name": "Como calcular o preço da marmita", "description": "Passo a passo para achar o custo por marmita e o preço direto e no app de entrega.", "inLanguage": "pt-BR", "step": [{"@type": "HowToStep", "name": "Calcule o custo por porção", "text": "Multiplique a porção de cada item pelo custo por grama."}, {"@type": "HowToStep", "name": "Some embalagem e gás", "text": "Inclua marmita, talher, sacola e o gás do lote."}, {"@type": "HowToStep", "name": "Some custos fixos e hora", "text": "Acrescente um percentual de custos fixos e o valor da sua hora."}, {"@type": "HowToStep", "name": "Divida pelo número de marmitas", "text": "O resultado é o custo por marmita."}, {"@type": "HowToStep", "name": "Preço direto", "text": "Divida o custo por (1 menos o lucro)."}, {"@type": "HowToStep", "name": "Preço no app", "text": "Divida o custo por (1 menos o lucro menos a taxa)."}]}
+</script>
+<style>
+:root{--bg:#fbf6ef;--surface:#fff;--ink:#2a1f17;--muted:#6f5f52;--line:#eadfd2;--accent:#c2410c;--accent-ink:#fff;--soft:#fde8d7;--good:#15803d;--warn:#9a3f08}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,7vw,3rem);font-weight:800}
+h2{font-size:clamp(1.5rem,5vw,2rem);font-weight:800}
+h3{font-size:1.1rem}
+p{margin:0 0 .8em}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+section{padding:36px 0}
+.muted{color:var(--muted)}
+.logo{font-family:Georgia,serif;font-weight:800;font-size:1.35rem;padding:14px 0}
+.logo span{color:var(--accent)}
+.btn{display:inline-block;font:inherit;font-weight:700;text-decoration:none;text-align:center;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:13px 22px;border-radius:999px;cursor:pointer;min-height:48px}
+.btn:hover{filter:brightness(.92)}
+.btn.sec{background:var(--surface);color:var(--accent)}
+.btn.block{display:block;width:100%}
+:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+.hero{display:grid;gap:22px;align-items:center;padding-top:8px}
+.hero img{width:100%;height:auto;max-width:420px;border-radius:18px;border:1px solid var(--line);justify-self:center}
+.lead{font-size:1.1rem;color:var(--muted)}
+.price-line{font-size:.95rem;color:var(--muted);margin:10px 0 0}
+.price-line b{color:var(--ink);font-size:1.15rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+.row{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-bottom:12px}
+.row .full{grid-column:1/-1}
+label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid #cdbfb0;border-radius:10px;padding:10px;width:100%;min-width:0;min-height:44px}
+.calc{border:2px solid var(--accent)}
+.chips{display:grid;gap:10px;grid-template-columns:1fr;margin-top:10px}
+.chip{background:var(--soft);border-radius:12px;padding:12px}
+.chip small{display:block;color:var(--muted)}
+.chip b{font-size:1.35rem}
+.warn{color:var(--warn);font-weight:600;margin-top:8px}
+.cta-box{margin-top:18px;background:var(--soft);border-radius:14px;padding:16px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{background:var(--accent);color:#fff;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+td.k{font-weight:700}
+ul.ok{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.ok li{padding-left:28px;position:relative}
+ul.ok li::before{content:"\2713";position:absolute;left:0;color:var(--good);font-weight:800}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 60px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+details p{color:var(--muted)}
+.final{text-align:center;background:var(--soft);border-radius:20px;padding:32px 16px}
+footer{color:var(--muted);font-size:.85rem;padding:24px 0 40px;border-top:1px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1}
+@media(min-width:700px){
+  .hero{grid-template-columns:1.2fr 1fr}
+  .row{grid-template-columns:repeat(3,1fr)}
+  .chips{grid-template-columns:repeat(3,1fr)}
+  .grid.c2{grid-template-columns:1fr 1fr}
+  section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.guides{padding:12px 0 8px}.guides h2{font-size:1.2rem}.guides ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.guides a{font-weight:600}@media(min-width:700px){.guides ul{grid-template-columns:repeat(3,1fr)}}
+
+.crumb{font-size:.85rem;color:var(--muted);padding:0 0 6px}
+.crumb a{color:var(--muted)}
+article{padding:12px 0 36px;max-width:760px}
+article h1{margin-bottom:.4em}
+article h2{margin-top:1.6em;font-size:clamp(1.3rem,4.5vw,1.6rem)}
+article li{margin-bottom:.4em}
+.formula{background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:700;overflow-wrap:anywhere}
+.small{font-size:.85rem}
+.more{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.more a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600;text-decoration:none}
+.guides{padding:12px 0 8px}
+.guides h2{font-size:1.2rem}
+.guides ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.guides a{font-weight:600}
+@media(min-width:700px){.more{grid-template-columns:1fr 1fr}.guides ul{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo"><a href="../" style="text-decoration:none;color:inherit">fich<span>inha</span></a></div>
+  <main>
+  <article>
+    <p class="crumb"><a href="../">Início</a> / Guias grátis</p>
+    <h1>Preço de marmita: direto ou no app de entrega</h1>
+    <p class="lead">Marmita é um produto de margem apertada: a comida é barata por porção, mas a embalagem, o gás e o tempo de cozinhar para vários clientes mudam o resultado. E quando entra o aplicativo de entrega, a taxa pode derrubar o lucro de vez. Veja como calcular as duas coisas.</p>
+    <p>Os números são <b>exemplos</b>, para um lote de 10 marmitas. Troque pelos seus preços. A lógica é a mesma do <a href="../como-precificar-brigadeiro/">passo a passo com brigadeiro</a>.</p>
+
+    <h2>Custo da proteína e dos acompanhamentos por porção</h2>
+    <p>Em vez de calcular a panela inteira, calcule uma marmita: pese a porção de cada item e multiplique pelo custo por grama. No exemplo, a proteína é frango e os acompanhamentos são arroz, feijão, legumes e batata.</p>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Exemplo de custo por porção de uma marmita">
+      <table>
+        <thead><tr><th>Item</th><th>Porção</th><th>Custo</th></tr></thead>
+        <tbody><tr><td>Frango (filé)</td><td>150 g</td><td>R$ 3,30</td></tr><tr><td>Arroz (cru)</td><td>100 g</td><td>R$ 0,60</td></tr><tr><td>Feijão (cru)</td><td>60 g</td><td>R$ 0,48</td></tr><tr><td>Legumes</td><td>80 g</td><td>R$ 0,40</td></tr><tr><td>Batata</td><td>150 g</td><td>R$ 0,83</td></tr><tr><td>Óleo e temperos</td><td></td><td>R$ 0,40</td></tr><tr><td>Ingredientes por marmita</td><td class="k"></td><td>R$ 6,00</td></tr></tbody>
+      </table>
+    </div>
+    <p class="muted small" style="margin-top:8px">Preços de exemplo, por quilo: frango R$ 22,00, arroz R$ 6,00, feijão R$ 8,00, legumes R$ 5,00, batata R$ 5,50. Arroz e feijão pesados crus. Os valores da tabela estão arredondados.</p>
+    <p style="margin-top:14px">Em um lote de 10 marmitas, os ingredientes somam R$ 60,05.</p>
+
+    <h2>Embalagem descartável, gás e tempo</h2>
+    <p>No exemplo, a marmita com tampa custa R$ 1,40, o talher R$ 0,35 e a sacola R$ 0,30, somando <b>R$ 2,05 por marmita</b>. O gás do lote custa R$ 4,00, se um botijão de R$ 100,00 (exemplo) dura 25 lotes. E cozinhar, montar e fechar leva 150 minutos, que a R$ 15,00 por hora valem R$ 37,50.</p>
+    <p>Com 10% de custos fixos sobre os ingredientes (cerca de R$ 6,00), o custo total do lote é R$ 128,06. Dividido por 10, cada marmita custa <b>R$ 12,81</b>.</p>
+
+    <h2>Preço direto</h2>
+    <p>Na venda direta, só entra o lucro. Se você quer 30% do preço de venda como lucro:</p>
+    <p class="formula">preço = custo por unidade ÷ (1 − lucro)</p>
+    <p>R$ 12,81 ÷ 0,70 dá R$ 18,29, e arredondado para cima de R$ 0,50 em R$ 0,50 fica <b>R$ 18,50</b>.</p>
+
+    <h2>Preço no aplicativo de entrega</h2>
+    <p>O aplicativo fica com uma porcentagem do preço. Então a conta precisa descontar a taxa e o lucro de uma vez:</p>
+    <p class="formula">preço = custo por unidade ÷ (1 − lucro − taxa)</p>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Exemplo de preço da marmita direto e no aplicativo">
+      <table>
+        <thead><tr><th>Canal</th><th>Preço sem arredondar</th><th>Preço arredondado</th><th>Lucro por marmita</th></tr></thead>
+        <tbody><tr><td>Direto (sem taxa)</td><td>R$ 18,29</td><td>R$ 18,50</td><td>R$ 5,69 (30,8%)</td></tr><tr><td>Taxa 12% (exemplo)</td><td>R$ 22,08</td><td>R$ 22,50</td><td>R$ 6,99 (31,1%)</td></tr><tr><td>Taxa 23% (exemplo)</td><td>R$ 27,25</td><td>R$ 27,50</td><td>R$ 8,37 (30,4%)</td></tr><tr><td>Taxa 27% (exemplo)</td><td>R$ 29,78</td><td>R$ 30,00</td><td>R$ 9,09 (30,3%)</td></tr></tbody>
+      </table>
+    </div>
+    <p class="muted small" style="margin-top:8px"><b>As taxas de 12%, 23% e 27% são apenas exemplos.</b> A taxa real depende do plano e do contrato. Veja a sua no painel do aplicativo.</p>
+    <p style="margin-top:14px">Mais sobre isso em <a href="../preco-no-ifood-com-taxa/">preço no iFood com taxa</a>.</p>
+
+    <h2>Calcule a sua marmita</h2>
+    <form class="card calc" id="calc" onsubmit="return false">
+      <div class="row">
+        <div><label for="c-ing">Ingredientes do lote (R$)</label><input id="c-ing" type="text" inputmode="decimal" value="60,05"></div><div><label for="c-rende">Marmitas do lote</label><input id="c-rende" type="text" inputmode="numeric" value="10"></div><div><label for="c-emb">Embalagem por marmita (R$)</label><input id="c-emb" type="text" inputmode="decimal" value="2,05"></div><div><label for="c-gas">Gás do lote (R$)</label><input id="c-gas" type="text" inputmode="decimal" value="4,00"></div><div><label for="c-min">Minutos de trabalho</label><input id="c-min" type="text" inputmode="numeric" value="150"></div><div><label for="c-hora">Valor da sua hora (R$)</label><input id="c-hora" type="text" inputmode="decimal" value="15"></div><div><label for="c-fixos">Custos fixos (% sobre ingredientes)</label><input id="c-fixos" type="text" inputmode="decimal" value="10"></div><div><label for="c-lucro">Lucro desejado (%)</label><input id="c-lucro" type="text" inputmode="decimal" value="30"></div><div><label for="c-taxa">Taxa do app (%), exemplo</label><input id="c-taxa" type="text" inputmode="decimal" value="23"></div>
+        <div><label for="c-arr">Arredondar para cima</label>
+          <select id="c-arr"><option value="0">Não arredondar</option><option value="0.1">R$ 0,10</option><option value="0.5" selected>R$ 0,50</option><option value="1">R$ 1,00</option></select></div>
+      </div>
+      <div aria-live="polite" id="c-out"></div>
+      <p class="muted small" style="margin:10px 0 0">A taxa preenchida é só um exemplo: use a do seu contrato. Nada é enviado nem salvo.</p>
+    </form>
+
+    <h2>Erros comuns no preço da marmita</h2>
+    <ul class="ok">
+      <li><b>Pesar à vista:</b> porção maior em um dia come o lucro do mês.</li>
+      <li><b>Esquecer talher e sacola:</b> pequenos itens somam em cada pedido.</li>
+      <li><b>Usar o mesmo preço no app:</b> a taxa muda a conta.</li>
+      <li><b>Não contar o gás:</b> cozinhar em quantidade gasta mais do que em casa.</li>
+    </ul>
+
+    <h2>Perguntas rápidas</h2>
+    <details><summary>Quanto cobrar por uma marmita?</summary><p>Calcule o custo por marmita, escolha o lucro e divida por (1 − lucro). O valor de R$ 18,50 é só um exemplo.</p></details>
+    <details><summary>O preço no app precisa ser maior?</summary><p>Sim, porque a taxa sai do preço. Use a fórmula com lucro e taxa.</p></details>
+    <details><summary>Posso cobrar diferente por proteína?</summary><p>Pode, e deve: calcule uma ficha para cada opção.</p></details>
+
+    <h2>Quer fazer isso sem refazer a conta toda vez?</h2>
+    <div class="cta-box">
+        <p style="margin:0 0 10px"><b>Faça uma vez e use sempre.</b> A Planilha Fichinha faz essa conta sozinha para todas as suas receitas, com ficha técnica, custos fixos e preço por canal. Pagamento único de R$ 17,90, sem mensalidade.</p>
+        <a class="btn block" href="https://pay.kiwify.com.br/b70Yt20" target="_blank" rel="noopener">Quero a planilha por R$ 17,90</a>
+        <p class="small muted" style="margin:10px 0 0">Prefere testar antes? Use a <a href="../#calculadora">calculadora grátis da página inicial</a>.</p>
+      </div>
+    <section style="padding:24px 0 0">
+      <h2>Leia também</h2>
+      <ul class="more"><li><a href="../como-precificar-brigadeiro/">Como precificar brigadeiro e docinho: passo a passo</a></li><li><a href="../preco-no-ifood-com-taxa/">Preço no iFood com taxa: como calcular sem perder lucro</a></li><li><a href="../ficha-tecnica-de-receita/">Ficha técnica de receita: o que é e como fazer</a></li><li><a href="../quanto-cobrar-bolo-de-pote/">Quanto cobrar no bolo de pote: custo, rendimento e lucro</a></li><li><a href="../quanto-cobrar-cento-de-salgado/">Quanto cobrar no cento de salgado: frito ou congelado</a></li><li><a href="../#calculadora">Calculadora grátis com os três canais de venda</a></li></ul>
+    </section>
+  </article>
+  </main>
+  <footer>Planilha Fichinha. Os valores e taxas deste guia são exemplos e estimativas, não promessa de resultado: confira as taxas do seu contrato com a maquininha e o aplicativo de entrega e use os custos reais da sua cozinha.</footer>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var fmt=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+  function num(id){var v=parseFloat(String($(id).value).replace(',','.'));return isFinite(v)?v:NaN}
+  function calc(){
+    var ing=num('c-ing'),rende=num('c-rende'),out=$('c-out');
+    var emb=num('c-emb')||0,gas=num('c-gas')||0,min=num('c-min')||0,hora=num('c-hora')||0,fixos=(num('c-fixos')||0)/100,lucro=(num('c-lucro')||0)/100,taxa=(num('c-taxa')||0)/100,step=parseFloat($('c-arr').value)||0;
+    if(!(ing>=0)||!(rende>0)){out.innerHTML='<p class="muted" style="margin:0">Preencha o custo do lote e quantas marmitas ele rende.</p>';return}
+    var total=ing+ing*fixos+emb*rende+gas+min/60*hora,unit=total/rende,d=1-lucro,da=1-lucro-taxa;
+    if(da<=0.05){out.innerHTML='<p class="warn">Atenção: lucro + taxa chegam a 95% ou mais. Reduza o lucro desejado ou a taxa para ver o preço.</p>';return}
+    var pd=unit/d,pa=unit/da;if(step>0){pd=Math.ceil(pd/step-1e-9)*step;pa=Math.ceil(pa/step-1e-9)*step}
+    out.innerHTML='<div class="chips"><div class="chip"><small>Custo por marmita</small><b id="o-unit">'+fmt.format(unit)+'</b></div><div class="chip"><small>Preço direto</small><b id="o-preco">'+fmt.format(pd)+'</b></div><div class="chip"><small>Preço no app</small><b id="o-app">'+fmt.format(pa)+'</b></div></div>'+'<p class="muted small" style="margin:10px 0 0" id="o-lucro">Lucro por marmita: '+fmt.format(pd-unit)+' no direto e '+fmt.format(pa-unit-pa*taxa)+' no app.</p>';
+  }
+  ["c-ing", "c-rende", "c-emb", "c-gas", "c-min", "c-hora", "c-fixos", "c-lucro", "c-taxa", "c-arr"].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});
+  calc();
+})();
+</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.kiwify"]');if(a){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'clique-comprar-preco-de-marmita',title:'clique-comprar-preco-de-marmita',event:true})}catch(_){}}});</script>
+<script data-goatcounter="https://fichinha.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
