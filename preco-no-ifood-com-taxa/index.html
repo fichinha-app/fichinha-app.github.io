@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preço no iFood com taxa: como calcular sem perder lucro</title>
+<meta name="description" content="Veja como calcular o preço de venda em aplicativo de entrega sem a taxa comer o lucro, com a fórmula certa e tabela de exemplo. Taxas citadas são só exemplos.">
+<link rel="canonical" href="https://fichinha-app.github.io/preco-no-ifood-com-taxa/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#c2410c">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Planilha Fichinha">
+<meta property="og:title" content="Preço no iFood com taxa: como calcular sem perder lucro">
+<meta property="og:description" content="Veja como calcular o preço de venda em aplicativo de entrega sem a taxa comer o lucro, com a fórmula certa e tabela de exemplo. Taxas citadas são só exemplos.">
+<meta property="og:url" content="https://fichinha-app.github.io/preco-no-ifood-com-taxa/">
+<meta property="og:image" content="https://fichinha-app.github.io/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Preço no iFood com taxa: como calcular sem perder lucro">
+<meta name="twitter:description" content="Veja como calcular o preço de venda em aplicativo de entrega sem a taxa comer o lucro, com a fórmula certa e tabela de exemplo. Taxas citadas são só exemplos.">
+<meta name="twitter:image" content="https://fichinha-app.github.io/capa.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Preço no iFood com taxa: como calcular sem perder lucro", "description": "Veja como calcular o preço de venda em aplicativo de entrega sem a taxa comer o lucro, com a fórmula certa e tabela de exemplo. Taxas citadas são só exemplos.", "inLanguage": "pt-BR", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "mainEntityOfPage": "https://fichinha-app.github.io/preco-no-ifood-com-taxa/", "image": "https://fichinha-app.github.io/capa.png", "author": {"@type": "Organization", "name": "Planilha Fichinha", "url": "https://fichinha-app.github.io/"}, "publisher": {"@type": "Organization", "name": "Planilha Fichinha", "url": "https://fichinha-app.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "HowTo", "name": "Como calcular o preço de venda em aplicativo de entrega com taxa", "description": "Passo a passo para definir o preço em aplicativo de entrega usando a fórmula custo por unidade dividido por (1 menos lucro menos taxa).", "inLanguage": "pt-BR", "step": [{"@type": "HowToStep", "name": "Pegue o custo por unidade", "text": "Use o custo com ingredientes, embalagem, custos fixos e a sua hora."}, {"@type": "HowToStep", "name": "Veja a taxa do seu plano", "text": "Consulte no painel do aplicativo a taxa total do seu contrato."}, {"@type": "HowToStep", "name": "Escolha o lucro", "text": "Defina o lucro como porcentagem do preço de venda."}, {"@type": "HowToStep", "name": "Divida o custo", "text": "Divida o custo por unidade por (1 menos lucro menos taxa)."}, {"@type": "HowToStep", "name": "Arredonde para cima", "text": "Arredonde o resultado e confira se o preço ainda é aceito pelo cliente."}]}
+</script>
+<style>
+:root{--bg:#fbf6ef;--surface:#fff;--ink:#2a1f17;--muted:#6f5f52;--line:#eadfd2;--accent:#c2410c;--accent-ink:#fff;--soft:#fde8d7;--good:#15803d;--warn:#9a3f08}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,7vw,3rem);font-weight:800}
+h2{font-size:clamp(1.5rem,5vw,2rem);font-weight:800}
+h3{font-size:1.1rem}
+p{margin:0 0 .8em}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+section{padding:36px 0}
+.muted{color:var(--muted)}
+.logo{font-family:Georgia,serif;font-weight:800;font-size:1.35rem;padding:14px 0}
+.logo span{color:var(--accent)}
+.btn{display:inline-block;font:inherit;font-weight:700;text-decoration:none;text-align:center;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:13px 22px;border-radius:999px;cursor:pointer;min-height:48px}
+.btn:hover{filter:brightness(.92)}
+.btn.sec{background:var(--surface);color:var(--accent)}
+.btn.block{display:block;width:100%}
+:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+.hero{display:grid;gap:22px;align-items:center;padding-top:8px}
+.hero img{width:100%;height:auto;max-width:420px;border-radius:18px;border:1px solid var(--line);justify-self:center}
+.lead{font-size:1.1rem;color:var(--muted)}
+.price-line{font-size:.95rem;color:var(--muted);margin:10px 0 0}
+.price-line b{color:var(--ink);font-size:1.15rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+.row{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-bottom:12px}
+.row .full{grid-column:1/-1}
+label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid #cdbfb0;border-radius:10px;padding:10px;width:100%;min-width:0;min-height:44px}
+.calc{border:2px solid var(--accent)}
+.chips{display:grid;gap:10px;grid-template-columns:1fr;margin-top:10px}
+.chip{background:var(--soft);border-radius:12px;padding:12px}
+.chip small{display:block;color:var(--muted)}
+.chip b{font-size:1.35rem}
+.warn{color:var(--warn);font-weight:600;margin-top:8px}
+.cta-box{margin-top:18px;background:var(--soft);border-radius:14px;padding:16px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{background:var(--accent);color:#fff;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+td.k{font-weight:700}
+ul.ok{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.ok li{padding-left:28px;position:relative}
+ul.ok li::before{content:"\2713";position:absolute;left:0;color:var(--good);font-weight:800}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 60px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+details p{color:var(--muted)}
+.final{text-align:center;background:var(--soft);border-radius:20px;padding:32px 16px}
+footer{color:var(--muted);font-size:.85rem;padding:24px 0 40px;border-top:1px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1}
+@media(min-width:700px){
+  .hero{grid-template-columns:1.2fr 1fr}
+  .row{grid-template-columns:repeat(3,1fr)}
+  .chips{grid-template-columns:repeat(3,1fr)}
+  .grid.c2{grid-template-columns:1fr 1fr}
+  section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.guides{padding:12px 0 8px}.guides h2{font-size:1.2rem}.guides ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.guides a{font-weight:600}@media(min-width:700px){.guides ul{grid-template-columns:repeat(3,1fr)}}
+
+.crumb{font-size:.85rem;color:var(--muted);padding:0 0 6px}
+.crumb a{color:var(--muted)}
+article{padding:12px 0 36px;max-width:760px}
+article h1{margin-bottom:.4em}
+article h2{margin-top:1.6em;font-size:clamp(1.3rem,4.5vw,1.6rem)}
+article li{margin-bottom:.4em}
+.formula{background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:700;overflow-wrap:anywhere}
+.small{font-size:.85rem}
+.more{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.more a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600;text-decoration:none}
+.guides{padding:12px 0 8px}
+.guides h2{font-size:1.2rem}
+.guides ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.guides a{font-weight:600}
+@media(min-width:700px){.more{grid-template-columns:1fr 1fr}.guides ul{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo"><a href="../" style="text-decoration:none;color:inherit">fich<span>inha</span></a></div>
+  <main>
+  <article>
+    <p class="crumb"><a href="../">Início</a> / Guias grátis</p>
+    <h1>Preço no iFood com taxa: como calcular sem perder lucro</h1>
+    <p class="lead">Você coloca o docinho no aplicativo pelo mesmo preço do balcão e, no fim do mês, parece que trabalhou de graça. A taxa de entrega e de comissão come uma parte de cada venda, e só uma conta resolve isso: a que desconta a taxa do preço, e não a que soma por cima.</p>
+    <p>Este guia usa o mesmo brigadeiro do <a href="../como-precificar-brigadeiro/">passo a passo de precificação</a>, com custo de R$ 1,69 por unidade. Se você ainda não sabe o seu custo, comece por lá.</p>
+
+    <h2>O que é a taxa do aplicativo</h2>
+    <p>Aplicativos de entrega ficam com uma porcentagem de cada pedido, e às vezes cobram outras tarifas. Essa porcentagem sai do valor que o cliente pagou antes de o dinheiro chegar a você. Se o prato custa R$ 10,00 e, por exemplo, a taxa é de 25%, você recebe R$ 7,50, e não R$ 10,00. O percentual depende do plano e do contrato que você tem, por isso consulte o seu painel de parceiro.</p>
+
+    <h2>O erro comum: somar a taxa por cima</h2>
+    <p>É tentador pensar assim: &quot;meu preço é R$ 2,60 e a taxa é 27%, então coloco 27% a mais&quot;. A taxa, porém, é calculada sobre o preço final, que já é maior. Ao somar por cima, o desconto cai sobre um valor que você não considerou, e o lucro encolhe. A tabela mostra o efeito com lucro desejado de 35% e custo de R$ 1,69.</p>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Exemplo de preço certo e preço somando a taxa">
+      <table>
+        <thead><tr><th>Taxa (exemplo)</th><th>Preço certo</th><th>Preço somando por cima</th><th>Lucro real no preço errado</th></tr></thead>
+        <tbody><tr><td>12%</td><td class="k">R$ 3,19</td><td>R$ 2,91</td><td>R$ 0,87 (30,0%)</td></tr><tr><td>23%</td><td class="k">R$ 4,02</td><td>R$ 3,20</td><td>R$ 0,77 (24,2%)</td></tr><tr><td>27%</td><td class="k">R$ 4,45</td><td>R$ 3,30</td><td>R$ 0,72 (21,8%)</td></tr></tbody>
+      </table>
+    </div>
+    <p class="muted small" style="margin-top:8px"><b>As taxas de 12%, 23% e 27% são apenas exemplos.</b> A taxa real depende do plano, da região e do contrato de cada loja. Valores sem arredondamento.</p>
+    <p style="margin-top:14px">Repare: com 27%, somar por cima deixa o lucro em torno de 22% do preço, e não nos 35% que você queria.</p>
+
+    <h2>A conta certa, em linguagem simples</h2>
+    <p>De cada R$ 1,00 que o cliente paga, uma parte vai para a taxa, uma parte é o seu lucro e o restante precisa cobrir o custo. Então:</p>
+    <p class="formula">preço = custo por unidade ÷ (1 − lucro − taxa)</p>
+    <p>Com lucro de 35% e taxa de exemplo de 27%, sobram 38% do preço para cobrir o custo. Como o custo é R$ 1,69, o preço é R$ 1,69 ÷ 0,38, cerca de R$ 4,45, que arredondado para cima de R$ 0,50 em R$ 0,50 vira <b>R$ 4,50</b>. Confira: 27% de R$ 4,50 é R$ 1,22 de taxa e 35% é R$ 1,58 de lucro, e o restante cobre o custo.</p>
+
+    <h2>Passo a passo para precificar no app</h2>
+    <ul class="ok">
+      <li><b>Passo 1:</b> pegue o seu custo por unidade, já com ingredientes, embalagem, custos fixos e a sua hora.</li>
+      <li><b>Passo 2:</b> veja no painel do aplicativo qual é a taxa total do seu plano.</li>
+      <li><b>Passo 3:</b> escolha o lucro, como porcentagem do preço.</li>
+      <li><b>Passo 4:</b> calcule 1 menos o lucro menos a taxa e divida o custo por esse número.</li>
+      <li><b>Passo 5:</b> arredonde para cima e confira se o resultado ainda é um preço que o cliente aceita.</li>
+    </ul>
+
+    <h2>Calcule o seu preço com taxa</h2>
+    <form class="card calc" id="calc" onsubmit="return false">
+      <div class="row">
+        <div><label for="c-unit">Custo por unidade (R$)</label><input id="c-unit" type="text" inputmode="decimal" value="1,69"></div>
+        <div><label for="c-lucro">Lucro desejado (%)</label><input id="c-lucro" type="text" inputmode="decimal" value="35"></div>
+        <div><label for="c-taxa">Taxa do app (%), exemplo</label><input id="c-taxa" type="text" inputmode="decimal" value="27"></div>
+        <div><label for="c-arr">Arredondar para cima</label>
+          <select id="c-arr"><option value="0">Não arredondar</option><option value="0.1">R$ 0,10</option><option value="0.5" selected>R$ 0,50</option><option value="1">R$ 1,00</option></select></div>
+      </div>
+      <div aria-live="polite" id="c-out"></div>
+      <p class="muted small" style="margin:10px 0 0">A taxa preenchida é só um exemplo: use a do seu contrato. Nada é enviado nem salvo.</p>
+    </form>
+
+    <h2>E se a conta não fechar?</h2>
+    <p>Se lucro e taxa somados chegam perto de 100%, o preço dispara e deixa de fazer sentido. Nesse caso, você pode reduzir o lucro no aplicativo, vender combos com ticket maior ou concentrar as vendas por outros canais. Para ver o preço em cada canal ao mesmo tempo, use a <a href="../#calculadora">calculadora da página inicial</a>.</p>
+    <p>Quem prepara marmita ou doces e quer cadastrar custos uma única vez pode ler a <a href="../ficha-tecnica-de-receita/">explicação sobre ficha técnica</a>.</p>
+
+    <h2>Quer o preço de todos os canais de uma vez?</h2>
+    <div class="cta-box">
+        <p style="margin:0 0 10px"><b>Venda direta, maquininha e app, cada um com o seu preço.</b> A Planilha Fichinha faz essa conta sozinha para todas as suas receitas, com ficha técnica, custos fixos e preço por canal. Pagamento único de R$ 17,90, sem mensalidade.</p>
+        <a class="btn block" href="https://pay.kiwify.com.br/b70Yt20" target="_blank" rel="noopener">Quero a planilha por R$ 17,90</a>
+        <p class="small muted" style="margin:10px 0 0">Prefere testar antes? Use a <a href="../#calculadora">calculadora grátis da página inicial</a>.</p>
+      </div>
+    <section style="padding:24px 0 0">
+      <h2>Leia também</h2>
+      <ul class="more"><li><a href="../como-precificar-brigadeiro/">Como precificar brigadeiro e docinho: passo a passo</a></li><li><a href="../ficha-tecnica-de-receita/">Ficha técnica de receita: o que é e como fazer</a></li><li><a href="../quanto-cobrar-bolo-de-pote/">Quanto cobrar no bolo de pote: custo, rendimento e lucro</a></li><li><a href="../quanto-cobrar-cento-de-salgado/">Quanto cobrar no cento de salgado: frito ou congelado</a></li><li><a href="../preco-de-marmita/">Preço de marmita: direto ou no app de entrega</a></li><li><a href="../#calculadora">Calculadora grátis com os três canais de venda</a></li></ul>
+    </section>
+  </article>
+  </main>
+  <footer>Planilha Fichinha. Os valores e taxas deste guia são exemplos e estimativas, não promessa de resultado: confira as taxas do seu contrato com a maquininha e o aplicativo de entrega e use os custos reais da sua cozinha.</footer>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var fmt=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+  function num(id){var v=parseFloat(String($(id).value).replace(',','.'));return isFinite(v)?v:NaN}
+  function calc(){
+    var unit=num('c-unit'),l=(num('c-lucro')||0)/100,t=(num('c-taxa')||0)/100,step=parseFloat($('c-arr').value)||0,out=$('c-out');
+    if(!(unit>0)){out.innerHTML='<p class="muted" style="margin:0">Informe o custo por unidade.</p>';return}
+    var d=1-l-t;
+    if(d<=0.05){out.innerHTML='<p class="warn">Atenção: lucro + taxa chegam a 95% ou mais. Reduza o lucro desejado ou a taxa para ver o preço.</p>';return}
+    var p=unit/d,pr=p;if(step>0)pr=Math.ceil(p/step-1e-9)*step;
+    var errado=unit/(1-l)*(1+t),lreal=errado*(1-t)-unit;
+    out.innerHTML='<div class="chips"><div class="chip"><small>Preço certo</small><b id="o-preco">'+fmt.format(p)+'</b></div><div class="chip"><small>Preço arredondado</small><b id="o-arr">'+fmt.format(pr)+'</b></div><div class="chip"><small>Se somar a taxa por cima</small><b id="o-errado">'+fmt.format(errado)+'</b></div></div><p class="muted small" style="margin:10px 0 0" id="o-nota">Somando a taxa por cima, o lucro real cai para '+fmt.format(lreal)+' por unidade ('+(lreal/errado*100).toLocaleString('pt-BR',{maximumFractionDigits:1})+'% do preço).</p>';
+  }
+  ['c-unit','c-lucro','c-taxa','c-arr'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});
+  calc();
+})();
+</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.kiwify"]');if(a){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'clique-comprar-preco-no-ifood-com-taxa',title:'clique-comprar-preco-no-ifood-com-taxa',event:true})}catch(_){}}});</script>
+<script data-goatcounter="https://fichinha.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
