@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha técnica de receita: o que é e como fazer</title>
+<meta name="description" content="Entenda o que é ficha técnica de receita, quais são os campos e como converter o preço da embalagem em custo por grama, ml ou unidade.">
+<link rel="canonical" href="https://fichinha-app.github.io/ficha-tecnica-de-receita/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#c2410c">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Planilha Fichinha">
+<meta property="og:title" content="Ficha técnica de receita: o que é e como fazer">
+<meta property="og:description" content="Entenda o que é ficha técnica de receita, quais são os campos e como converter o preço da embalagem em custo por grama, ml ou unidade.">
+<meta property="og:url" content="https://fichinha-app.github.io/ficha-tecnica-de-receita/">
+<meta property="og:image" content="https://fichinha-app.github.io/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ficha técnica de receita: o que é e como fazer">
+<meta name="twitter:description" content="Entenda o que é ficha técnica de receita, quais são os campos e como converter o preço da embalagem em custo por grama, ml ou unidade.">
+<meta name="twitter:image" content="https://fichinha-app.github.io/capa.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Ficha técnica de receita: o que é e como fazer", "description": "Entenda o que é ficha técnica de receita, quais são os campos e como converter o preço da embalagem em custo por grama, ml ou unidade.", "inLanguage": "pt-BR", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "mainEntityOfPage": "https://fichinha-app.github.io/ficha-tecnica-de-receita/", "image": "https://fichinha-app.github.io/capa.png", "author": {"@type": "Organization", "name": "Planilha Fichinha", "url": "https://fichinha-app.github.io/"}, "publisher": {"@type": "Organization", "name": "Planilha Fichinha", "url": "https://fichinha-app.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ficha técnica é a mesma coisa que receita?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A receita diz como fazer; a ficha técnica soma quantidades, custos e rendimento para você saber quanto cobrar."}}, {"@type": "Question", "name": "Preciso colocar o sal e o óleo?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, mesmo sendo pouco. Muitos pequenos itens somados fazem diferença no fim do mês."}}, {"@type": "Question", "name": "Como calculo o custo de um ovo?", "acceptedAnswer": {"@type": "Answer", "text": "Divida o preço da cartela ou da dúzia pelo número de ovos. Esse é o custo de uma unidade."}}, {"@type": "Question", "name": "Dá para fazer a ficha técnica no caderno?", "acceptedAnswer": {"@type": "Answer", "text": "Dá, mas é trabalhoso refazer a conta a cada reajuste. Uma planilha recalcula sozinha quando você muda o preço de um ingrediente."}}]}
+</script>
+<style>
+:root{--bg:#fbf6ef;--surface:#fff;--ink:#2a1f17;--muted:#6f5f52;--line:#eadfd2;--accent:#c2410c;--accent-ink:#fff;--soft:#fde8d7;--good:#15803d;--warn:#9a3f08}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,7vw,3rem);font-weight:800}
+h2{font-size:clamp(1.5rem,5vw,2rem);font-weight:800}
+h3{font-size:1.1rem}
+p{margin:0 0 .8em}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+section{padding:36px 0}
+.muted{color:var(--muted)}
+.logo{font-family:Georgia,serif;font-weight:800;font-size:1.35rem;padding:14px 0}
+.logo span{color:var(--accent)}
+.btn{display:inline-block;font:inherit;font-weight:700;text-decoration:none;text-align:center;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:13px 22px;border-radius:999px;cursor:pointer;min-height:48px}
+.btn:hover{filter:brightness(.92)}
+.btn.sec{background:var(--surface);color:var(--accent)}
+.btn.block{display:block;width:100%}
+:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+.hero{display:grid;gap:22px;align-items:center;padding-top:8px}
+.hero img{width:100%;height:auto;max-width:420px;border-radius:18px;border:1px solid var(--line);justify-self:center}
+.lead{font-size:1.1rem;color:var(--muted)}
+.price-line{font-size:.95rem;color:var(--muted);margin:10px 0 0}
+.price-line b{color:var(--ink);font-size:1.15rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+.row{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-bottom:12px}
+.row .full{grid-column:1/-1}
+label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid #cdbfb0;border-radius:10px;padding:10px;width:100%;min-width:0;min-height:44px}
+.calc{border:2px solid var(--accent)}
+.chips{display:grid;gap:10px;grid-template-columns:1fr;margin-top:10px}
+.chip{background:var(--soft);border-radius:12px;padding:12px}
+.chip small{display:block;color:var(--muted)}
+.chip b{font-size:1.35rem}
+.warn{color:var(--warn);font-weight:600;margin-top:8px}
+.cta-box{margin-top:18px;background:var(--soft);border-radius:14px;padding:16px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{background:var(--accent);color:#fff;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+td.k{font-weight:700}
+ul.ok{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.ok li{padding-left:28px;position:relative}
+ul.ok li::before{content:"\2713";position:absolute;left:0;color:var(--good);font-weight:800}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 60px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+details p{color:var(--muted)}
+.final{text-align:center;background:var(--soft);border-radius:20px;padding:32px 16px}
+footer{color:var(--muted);font-size:.85rem;padding:24px 0 40px;border-top:1px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1}
+@media(min-width:700px){
+  .hero{grid-template-columns:1.2fr 1fr}
+  .row{grid-template-columns:repeat(3,1fr)}
+  .chips{grid-template-columns:repeat(3,1fr)}
+  .grid.c2{grid-template-columns:1fr 1fr}
+  section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.guides{padding:12px 0 8px}.guides h2{font-size:1.2rem}.guides ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.guides a{font-weight:600}@media(min-width:700px){.guides ul{grid-template-columns:repeat(3,1fr)}}
+
+.crumb{font-size:.85rem;color:var(--muted);padding:0 0 6px}
+.crumb a{color:var(--muted)}
+article{padding:12px 0 36px;max-width:760px}
+article h1{margin-bottom:.4em}
+article h2{margin-top:1.6em;font-size:clamp(1.3rem,4.5vw,1.6rem)}
+article li{margin-bottom:.4em}
+.formula{background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:700;overflow-wrap:anywhere}
+.small{font-size:.85rem}
+.more{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.more a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600;text-decoration:none}
+.guides{padding:12px 0 8px}
+.guides h2{font-size:1.2rem}
+.guides ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.guides a{font-weight:600}
+@media(min-width:700px){.more{grid-template-columns:1fr 1fr}.guides ul{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo"><a href="../" style="text-decoration:none;color:inherit">fich<span>inha</span></a></div>
+  <main>
+  <article>
+    <p class="crumb"><a href="../">Início</a> / Guias grátis</p>
+    <h1>Ficha técnica de receita: o que é e como fazer a sua</h1>
+    <p class="lead">Ficha técnica é a receita com preço. Em vez de só listar os ingredientes e as quantidades, ela mostra quanto cada pedacinho custa, e é daí que sai o preço certo para vender. Para quem faz doces, salgados ou marmitas, é a base de qualquer cálculo.</p>
+
+    <h2>Para que serve uma ficha técnica</h2>
+    <p>Com ela você descobre o custo de cada receita, percebe quando um ingrediente encareceu, mantém o mesmo padrão toda vez que produz e consegue ensinar alguém a fazer igual. Também é o ponto de partida do <a href="../como-precificar-brigadeiro/">passo a passo de precificação</a>: sem custo por unidade, o preço vira palpite.</p>
+
+    <h2>Os campos de uma ficha técnica</h2>
+    <ul class="ok">
+      <li><b>Nome da receita:</b> brigadeiro gourmet, marmita de frango, bolo de pote.</li>
+      <li><b>Rendimento:</b> quantas unidades, porções ou marmitas saem de uma receita.</li>
+      <li><b>Ingredientes:</b> um por linha, incluindo o que parece pouco, como o sal e o óleo.</li>
+      <li><b>Quantidade usada:</b> em gramas, mililitros ou unidades, pesada na balança.</li>
+      <li><b>Custo por grama, ml ou unidade:</b> vem do preço da embalagem.</li>
+      <li><b>Custo da linha:</b> custo por grama multiplicado pela quantidade usada.</li>
+      <li><b>Embalagem:</b> forminha, pote, tampa, etiqueta.</li>
+      <li><b>Tempo de preparo:</b> para cobrar a sua hora.</li>
+      <li><b>Custo total e custo por unidade:</b> soma de tudo, dividida pelo rendimento.</li>
+    </ul>
+
+    <h2>Como transformar a embalagem em custo por grama</h2>
+    <p>Você compra em pacote, mas usa em colherada. Para fazer a ponte, divida o que pagou pelo conteúdo da embalagem:</p>
+    <p class="formula">custo por grama = preço pago ÷ gramas da embalagem</p>
+    <p>Vale para mililitros e para unidades. Se a embalagem vem em quilo, converta: 1 kg tem 1.000 g, e 1 litro tem 1.000 ml. Um pacote de 1 kg por R$ 8,00 custa R$ 0,008 por grama. Para ovos, use o preço de uma cartela dividido pelo número de ovos.</p>
+
+    <h2>Exemplo: granulado do brigadeiro</h2>
+    <p>Um pote de granulado belga de 150 g custou R$ 14,00. O custo por grama é R$ 14,00 ÷ 150, cerca de R$ 0,093. Se a receita usa 120 g, o custo dessa linha é <b>R$ 11,20</b>. Repita para cada ingrediente e some: no exemplo do brigadeiro com 25 unidades, os ingredientes e a embalagem somam R$ 25,96.</p>
+
+    <h2>Como montar a ficha, na prática</h2>
+    <p>Pegue uma folha ou uma planilha e comece pelo rendimento. Depois, liste cada ingrediente na ordem em que aparece na receita, escreva a quantidade que você pesou e, ao lado, o custo da linha. Embalagens vêm no final. Por último, escreva o tempo de preparo e some tudo.</p>
+    <p>No brigadeiro do exemplo, as linhas ficam assim: leite condensado 395 g, creme de leite 100 g, cacau 30 g, manteiga 15 g, granulado 120 g e 25 forminhas. A soma das linhas dá o custo dos ingredientes e da embalagem, e é esse número que entra na conta do preço. Ingredientes que se repetem em várias receitas, como leite condensado, só precisam ter o preço atualizado em um lugar, e é aí que uma planilha economiza trabalho.</p>
+    <p>Para marmitas, a ideia é a mesma, mas cada porção tem vários componentes: arroz, feijão, proteína, acompanhamento e a marmita em si. Faça uma ficha para cada preparo e depois some as porções que vão em cada embalagem.</p>
+
+    <h2>Teste a conversão</h2>
+    <form class="card calc" id="calc" onsubmit="return false">
+      <div class="row">
+        <div><label for="c-preco">Preço pago (R$)</label><input id="c-preco" type="text" inputmode="decimal" value="14"></div>
+        <div><label for="c-qtd">Conteúdo da embalagem</label><input id="c-qtd" type="text" inputmode="decimal" value="150"></div>
+        <div><label for="c-un">Unidade da embalagem</label>
+          <select id="c-un"><option value="g" selected>g (gramas)</option><option value="kg">kg (quilos)</option><option value="ml">ml (mililitros)</option><option value="l">L (litros)</option><option value="un">unidades</option></select></div>
+        <div><label for="c-usa">Quantidade usada (em g, ml ou unidades)</label><input id="c-usa" type="text" inputmode="decimal" value="120"></div>
+      </div>
+      <div aria-live="polite" id="c-out"></div>
+      <p class="muted small" style="margin:10px 0 0">Nada é enviado nem salvo.</p>
+    </form>
+
+    <h2>Cuidados ao montar a ficha</h2>
+    <ul class="ok">
+      <li><b>Pese, não estime:</b> colher de sopa varia de pessoa para pessoa.</li>
+      <li><b>Considere o rendimento real:</b> o que fica na panela e na peneira não vai para o cliente.</li>
+      <li><b>Atualize os preços:</b> a ficha envelhece quando o mercado muda.</li>
+      <li><b>Guarde uma ficha por receita:</b> variações, como outro recheio, merecem ficha própria.</li>
+    </ul>
+
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Ficha técnica é a mesma coisa que receita?</summary><p>Não. A receita diz como fazer; a ficha técnica soma quantidades, custos e rendimento para você saber quanto cobrar.</p></details>
+    <details><summary>Preciso colocar o sal e o óleo?</summary><p>Sim, mesmo sendo pouco. Muitos pequenos itens somados fazem diferença no fim do mês.</p></details>
+    <details><summary>Como calculo o custo de um ovo?</summary><p>Divida o preço da cartela ou da dúzia pelo número de ovos. Esse é o custo de uma unidade.</p></details>
+    <details><summary>Dá para fazer a ficha técnica no caderno?</summary><p>Dá, mas é trabalhoso refazer a conta a cada reajuste. Uma planilha recalcula sozinha quando você muda o preço de um ingrediente.</p></details>
+    <p style="margin-top:14px">Com a ficha pronta, o próximo passo é definir o preço de cada canal. Veja <a href="../preco-no-ifood-com-taxa/">como calcular o preço no iFood com taxa</a>.</p>
+
+    <h2>Prefere não montar tudo do zero?</h2>
+    <div class="cta-box">
+        <p style="margin:0 0 10px"><b>Cadastre os ingredientes uma vez.</b> A Planilha Fichinha faz essa conta sozinha para todas as suas receitas, com ficha técnica, custos fixos e preço por canal. Pagamento único de R$ 17,90, sem mensalidade.</p>
+        <a class="btn block" href="https://pay.kiwify.com.br/b70Yt20" target="_blank" rel="noopener">Quero a planilha por R$ 17,90</a>
+        <p class="small muted" style="margin:10px 0 0">Prefere testar antes? Use a <a href="../#calculadora">calculadora grátis da página inicial</a>.</p>
+      </div>
+    <section style="padding:24px 0 0">
+      <h2>Leia também</h2>
+      <ul class="more"><li><a href="../como-precificar-brigadeiro/">Como precificar brigadeiro e docinho: passo a passo</a></li><li><a href="../preco-no-ifood-com-taxa/">Preço no iFood com taxa: como calcular sem perder lucro</a></li><li><a href="../quanto-cobrar-bolo-de-pote/">Quanto cobrar no bolo de pote: custo, rendimento e lucro</a></li><li><a href="../quanto-cobrar-cento-de-salgado/">Quanto cobrar no cento de salgado: frito ou congelado</a></li><li><a href="../preco-de-marmita/">Preço de marmita: direto ou no app de entrega</a></li><li><a href="../#calculadora">Calculadora grátis com os três canais de venda</a></li></ul>
+    </section>
+  </article>
+  </main>
+  <footer>Planilha Fichinha. Os valores e taxas deste guia são exemplos e estimativas, não promessa de resultado: confira as taxas do seu contrato com a maquininha e o aplicativo de entrega e use os custos reais da sua cozinha.</footer>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var fmt=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+  function num(id){var v=parseFloat(String($(id).value).replace(',','.'));return isFinite(v)?v:NaN}
+  function calc(){
+    var p=num('c-preco'),q=num('c-qtd'),u=num('c-usa'),un=$('c-un').value,out=$('c-out');
+    if(!(p>=0)||!(q>0)){out.innerHTML='<p class="muted" style="margin:0">Informe o preço pago e o conteúdo da embalagem.</p>';return}
+    var f=(un==='kg'||un==='l')?1000:1,base=(un==='g'||un==='kg')?'g':(un==='ml'||un==='l')?'ml':'un';
+    var por=p/(q*f),nf=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2,maximumFractionDigits:4});
+    var h='<div class="chips"><div class="chip"><small>Custo por '+base+'</small><b id="o-por">'+nf.format(por)+'</b></div>';
+    if(u>=0)h+='<div class="chip"><small>Custo de '+u.toLocaleString('pt-BR')+' '+base+'</small><b id="o-linha">'+fmt.format(por*u)+'</b></div>';
+    out.innerHTML=h+'</div>';
+  }
+  ['c-preco','c-qtd','c-un','c-usa'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});
+  calc();
+})();
+</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.kiwify"]');if(a){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'clique-comprar-ficha-tecnica-de-receita',title:'clique-comprar-ficha-tecnica-de-receita',event:true})}catch(_){}}});</script>
+<script data-goatcounter="https://fichinha.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
