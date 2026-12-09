@@ -30,6 +30,7 @@ ul.lista li::before { content:"✔"; position:absolute; left:0; color:var(--verd
 .alerta { background:#fff1f0; border-left:8px solid var(--verm); }
 .info { background:#f4eefb; border-left:8px solid var(--azul); }
 .previas { display:flex; gap:12px; overflow-x:auto; padding:6px 0; }
+.previas a { flex:0 0 auto; line-height:0; }
 .previas img { height:300px; border-radius:8px; border:1px solid #ddd; }
 .preco { text-align:center; background:#fff; border:3px solid var(--amarelo); border-radius:18px; padding:24px; margin:30px 0; }
 .preco .valor { font-size:46px; font-weight:900; color:var(--azul); }
@@ -44,8 +45,8 @@ footer { margin-top:50px; padding:30px 0; background:#f1f1f1; font-size:15px; co
 <body>
 <header><div class="wrap">
   <div class="tag">Guia prático · letra grande</div>
-  <h1>Seu MEI em dia, passo a passo e em letra grande</h1>
-  <p class="sub">Um guia simples, em letra grande, que explica devagar o que o MEI precisa fazer: pagar o DAS, entregar a declaração anual, emitir nota fiscal e não cair em golpe. Com planilha de faturamento.</p>
+  <h1>MEI sem contador: DAS, declaração e nota fiscal explicados passo a passo</h1>
+  <p class="sub">Um guia em letra grande para você mesmo cuidar das obrigações básicas do MEI. Com planilha de faturamento.</p>
   <a class="cta" href="#comprar" data-checkout>Quero o guia por R$ 27</a>
   <p class="mini">PDF para ler no celular ou imprimir + planilha · garantia de 7 dias</p>
   <img class="capa" src="capa.jpg" alt="Capa do guia MEI em Dia" width="320" height="320">
@@ -70,10 +71,11 @@ footer { margin-top:50px; padding:30px 0; background:#f1f1f1; font-size:15px; co
 
   <h2>Veja algumas páginas</h2>
   <div class="previas">
-    <img src="previa-4.jpg" alt="Página sobre o DAS: valores, como gerar e pagar" loading="lazy">
-    <img src="previa-7.jpg" alt="Página com o passo a passo da nota fiscal de serviço" loading="lazy">
-    <img src="previa-12.jpg" alt="Calendário do ano do MEI, mês a mês" loading="lazy">
+    <a href="previa-4.jpg" target="_blank" rel="noopener"><img src="previa-4.jpg" alt="Página sobre o DAS: valores, como gerar e pagar" loading="lazy"></a>
+    <a href="previa-7.jpg" target="_blank" rel="noopener"><img src="previa-7.jpg" alt="Página com o passo a passo da nota fiscal de serviço" loading="lazy"></a>
+    <a href="previa-12.jpg" target="_blank" rel="noopener"><img src="previa-12.jpg" alt="Calendário do ano do MEI, mês a mês" loading="lazy"></a>
   </div>
+  <p class="mini">arraste para o lado para ver mais páginas</p>
 
   <h2>Para quem é</h2>
   <ul class="lista">
@@ -83,15 +85,24 @@ footer { margin-top:50px; padding:30px 0; background:#f1f1f1; font-size:15px; co
     <li>Para quem tem dificuldade com sites e quer tudo explicado devagar.</li>
   </ul>
 
+  <div class="box info"><b>Por que comprar, se os artigos são grátis?</b> Os artigos do site são grátis e ensinam um assunto de cada vez. O guia junta tudo em 13 páginas para imprimir e deixar à mão (ou com seus pais, se é você quem ajuda), com caixinhas para marcar e a planilha de faturamento.</div>
+
   <div class="preco" id="comprar">
     <div>MEI em Dia + planilha de faturamento</div>
     <div class="valor">R$ 27</div>
     <div class="mini">pagamento único · acesso imediato ao PDF e à planilha</div>
-    <a class="cta" href="#comprar" data-checkout data-goatcounter-click="clique-comprar-mei">Comprar agora</a>
-    <div class="mini">Pagamento seguro pela Kiwify (Pix, cartão ou boleto). Não gostou? Peça o reembolso em até 7 dias.</div>
+    <a class="cta" href="#comprar" data-checkout data-goatcounter-click="clique-comprar-mei">Quero o guia por R$ 27</a>
+    <div class="mini">13 páginas + planilha · Edição de dezembro de 2026 · Baseado em fontes oficiais: Receita Federal, Portal do Empreendedor e Sebrae</div>
+    <div class="mini" style="margin-top:8px">Pagamento seguro pela Kiwify (Pix, cartão ou boleto). Reembolso em até 7 dias pela própria Kiwify, sem precisar justificar.</div>
   </div>
 
-  <div class="box info"><b>Também da Passo Certo:</b> o <a href="../antigolpe/" data-goatcounter-click="cross-mei-antigolpe">Guia Antigolpe da Família</a> explica os golpes mais comuns do celular e o que fazer se alguém cair. E o <a href="../celular/" data-goatcounter-click="cross-mei-celular">Celular Sem Mistério</a> ensina o básico do celular em letra grande.</div>
+  <h2>Perguntas</h2>
+  <details><summary>Como recebo o guia?</summary><p>Logo depois do pagamento você recebe o acesso por e-mail e pode baixar o PDF e a planilha. Dá para ler no celular ou imprimir.</p></details>
+  <details><summary>Substitui um contador?</summary><p>Não. O guia explica as obrigações básicas do MEI para quem quer cuidar delas sozinho. Em casos diferentes ou complicados (por exemplo, se você passou do limite de faturamento), procure um contador ou o Sebrae.</p></details>
+  <details><summary>Vocês são do governo ou do Sebrae?</summary><p>Não. É um material educativo independente, sem ligação com a Receita Federal, o Sebrae ou o governo. O guia sempre indica os sites oficiais e gratuitos.</p></details>
+  <details><summary>Preciso pagar algo além do guia?</summary><p>Não. Gerar o DAS, fazer a declaração e emitir nota no site oficial é gratuito. Você paga só os impostos do MEI, direto para o governo.</p></details>
+  <details><summary>As informações estão atualizadas?</summary><p>Foram conferidas em dezembro de 2026, incluindo a nova lei de outubro de 2026 sobre o limite e o perdão de dívidas. Valores como o do DAS mudam todo janeiro, e o guia ensina onde conferir.</p></details>
+  <details><summary>A planilha funciona no celular?</summary><p>Sim. Ela abre no Excel, no Google Planilhas e em aplicativos de planilha do celular.</p></details>
 
   <h2>Leia grátis</h2>
   <ul class="lista">
@@ -107,13 +118,10 @@ footer { margin-top:50px; padding:30px 0; background:#f1f1f1; font-size:15px; co
     <li><a href="mei-tem-direito-a-aposentadoria-e-auxilio/">MEI tem direito a aposentadoria e auxílio?</a></li>
   </ul>
 
-  <h2>Perguntas</h2>
-  <details><summary>Como recebo o guia?</summary><p>Logo depois do pagamento você recebe o acesso por e-mail e pode baixar o PDF e a planilha. Dá para ler no celular ou imprimir.</p></details>
-  <details><summary>Substitui um contador?</summary><p>Não. O guia explica as obrigações básicas do MEI para quem quer cuidar delas sozinho. Em casos diferentes ou complicados (por exemplo, se você passou do limite de faturamento), procure um contador ou o Sebrae.</p></details>
-  <details><summary>Vocês são do governo ou do Sebrae?</summary><p>Não. É um material educativo independente, sem ligação com a Receita Federal, o Sebrae ou o governo. O guia sempre indica os sites oficiais e gratuitos.</p></details>
-  <details><summary>Preciso pagar algo além do guia?</summary><p>Não. Gerar o DAS, fazer a declaração e emitir nota no site oficial é gratuito. Você paga só os impostos do MEI, direto para o governo.</p></details>
-  <details><summary>As informações estão atualizadas?</summary><p>Foram conferidas em dezembro de 2026, incluindo a nova lei de outubro de 2026 sobre o limite e o perdão de dívidas. Valores como o do DAS mudam todo janeiro, e o guia ensina onde conferir.</p></details>
-  <details><summary>A planilha funciona no celular?</summary><p>Sim. Ela abre no Excel, no Google Planilhas e em aplicativos de planilha do celular.</p></details>
+  <div class="box info"><b>Também da Passo Certo:</b> o <a href="../antigolpe/" data-goatcounter-click="cross-mei-antigolpe">Guia Antigolpe da Família</a> explica os golpes mais comuns do celular e o que fazer se alguém cair. E o <a href="../celular/" data-goatcounter-click="cross-mei-celular">Celular Sem Mistério</a> ensina o básico do celular em letra grande.</div>
+
+  <a class="cta" href="#comprar" data-checkout data-goatcounter-click="clique-comprar-mei-fim">Quero o guia por R$ 27</a>
+  <p class="mini">Pagamento seguro pela Kiwify · reembolso em até 7 dias</p>
 </main>
 
 <footer><div class="wrap">
@@ -121,7 +129,6 @@ footer { margin-top:50px; padding:30px 0; background:#f1f1f1; font-size:15px; co
 </div></footer>
 
 <script>
-  // Link de checkout ainda não criado: preencher depois com o link da Kiwify (ex.: "https://pay.kiwify.com.br/xxxx").
   var CHECKOUT = "https://pay.kiwify.com.br/hMZI6Yl";
   if (CHECKOUT) document.querySelectorAll("[data-checkout]").forEach(function (a) { a.href = CHECKOUT; });
 </script>
