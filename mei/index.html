@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEI em Dia: guia em letra grande do MEI sem contador (DAS, nota fiscal e declaração)</title>
+<meta name="description" content="Guia em PDF e letra grande para quem é MEI e não tem contador: DAS todo mês, declaração anual, nota fiscal no Emissor Nacional, conta gov.br, limite de faturamento e golpes. Com planilha de faturamento.">
+<link rel="canonical" href="https://fichinha-app.github.io/mei/">
+<meta property="og:title" content="MEI em Dia">
+<meta property="og:description" content="Imposto, nota fiscal e declaração do MEI explicados devagar, em letra grande.">
+<meta property="og:image" content="https://fichinha-app.github.io/mei/capa.jpg">
+<style>
+:root { --azul:#7a3db8; --amarelo:#ffb703; --verm:#d62828; --verde:#2a9d4f; --fundo:#fffdf7; }
+* { box-sizing:border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size:20px; line-height:1.55; color:#1d1d1f; background:var(--fundo); }
+.wrap { max-width:760px; margin:0 auto; padding:0 20px; }
+header { background:var(--azul); color:#fff; padding:36px 0 44px; }
+header .tag { color:var(--amarelo); font-weight:800; letter-spacing:1px; text-transform:uppercase; font-size:15px; }
+h1 { font-size:38px; line-height:1.15; margin:10px 0 14px; }
+h2 { font-size:28px; color:var(--azul); margin:42px 0 12px; }
+.sub { font-size:21px; opacity:.95; }
+.cta { display:block; text-align:center; background:var(--amarelo); color:#1d1d1f; font-weight:800; font-size:23px; text-decoration:none; padding:18px 20px; border-radius:14px; margin:22px 0 8px; box-shadow:0 4px 0 #c98f00; }
+.cta:active { transform:translateY(2px); box-shadow:0 2px 0 #c98f00; }
+.mini { font-size:16px; color:#555; text-align:center; }
+header .mini { color:#ece2f7; }
+.capa { display:block; width:min(320px,80%); margin:26px auto 0; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,.35); }
+ul.lista { padding-left:0; list-style:none; } ul.lista li { padding-left:36px; position:relative; margin-bottom:10px; }
+ul.lista li::before { content:"✔"; position:absolute; left:0; color:var(--verde); font-weight:800; }
+.box { border-radius:14px; padding:18px 20px; margin:18px 0; }
+.alerta { background:#fff1f0; border-left:8px solid var(--verm); }
+.info { background:#f4eefb; border-left:8px solid var(--azul); }
+.previas { display:flex; gap:12px; overflow-x:auto; padding:6px 0; }
+.previas img { height:300px; border-radius:8px; border:1px solid #ddd; }
+.preco { text-align:center; background:#fff; border:3px solid var(--amarelo); border-radius:18px; padding:24px; margin:30px 0; }
+.preco .valor { font-size:46px; font-weight:900; color:var(--azul); }
+.brinde { background:#effaf1; border:2px dashed var(--verde); border-radius:14px; padding:18px 20px; }
+.brinde a { color:var(--verde); font-weight:800; }
+details { background:#fff; border:1px solid #e3e3e3; border-radius:12px; padding:14px 18px; margin:10px 0; }
+summary { font-weight:700; cursor:pointer; }
+footer { margin-top:50px; padding:30px 0; background:#f1f1f1; font-size:15px; color:#555; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="tag">Guia prático · letra grande</div>
+  <h1>Seu MEI em dia, passo a passo e em letra grande</h1>
+  <p class="sub">Um guia simples, em letra grande, que explica devagar o que o MEI precisa fazer: pagar o DAS, entregar a declaração anual, emitir nota fiscal e não cair em golpe. Com planilha de faturamento.</p>
+  <a class="cta" href="#comprar" data-checkout>Quero o guia por R$ 27</a>
+  <p class="mini">PDF para ler no celular ou imprimir + planilha · garantia de 7 dias</p>
+  <img class="capa" src="capa.jpg" alt="Capa do guia MEI em Dia" width="320" height="320">
+</div></header>
+
+<main class="wrap">
+  <h2>Ser MEI é simples. Ninguém explica direito.</h2>
+  <p>DAS, DASN-SIMEI, NFS-e, gov.br prata… São muitas siglas, e cada site fala de um jeito. Este guia junta tudo num lugar só, com uma coisa por página, passo a passo numerado e sem palavras difíceis. Informações conferidas em dezembro de 2026.</p>
+
+  <h2>O que tem no guia</h2>
+  <ul class="lista">
+    <li><b>Conta gov.br prata ou ouro:</b> como subir de nível pelo rosto ou pelo banco.</li>
+    <li><b>DAS todo mês:</b> valores de 2026, como gerar, pagar por Pix ou cartão, débito automático, o que acontece se atrasar e como parcelar.</li>
+    <li><b>Declaração anual (DASN-SIMEI):</b> passo a passo, mesmo para quem não faturou nada.</li>
+    <li><b>Nota fiscal de serviço</b> no Emissor Nacional, e quando ela é obrigatória.</li>
+    <li><b>Nota fiscal de produto</b> pela SEFAZ do seu estado.</li>
+    <li><b>Limite de faturamento:</b> o valor de 2026, o que a nova lei muda em 2027 e 2028, e o que fazer se passar.</li>
+    <li><b>Golpes contra o MEI:</b> boletos falsos, mensagens de “CNPJ cancelado” e sites que cobram pelo que é grátis.</li>
+    <li><b>Calendário do ano</b> mês a mês e folha de anotações.</li>
+    <li><b>Bônus: planilha de faturamento</b> que soma o mês, o ano e avisa quando você chega a 80% do limite.</li>
+  </ul>
+
+  <h2>Veja algumas páginas</h2>
+  <div class="previas">
+    <img src="previa-4.jpg" alt="Página sobre o DAS: valores, como gerar e pagar" loading="lazy">
+    <img src="previa-7.jpg" alt="Página com o passo a passo da nota fiscal de serviço" loading="lazy">
+    <img src="previa-12.jpg" alt="Calendário do ano do MEI, mês a mês" loading="lazy">
+  </div>
+
+  <h2>Para quem é</h2>
+  <ul class="lista">
+    <li>Para quem é <b>MEI e não tem contador</b>: manicure, eletricista, costureira, doceira, motorista, vendedor.</li>
+    <li>Para quem acabou de abrir o MEI e quer começar certo.</li>
+    <li>Para <b>filhos e netos</b> que ajudam os pais a cuidar do CNPJ.</li>
+    <li>Para quem tem dificuldade com sites e quer tudo explicado devagar.</li>
+  </ul>
+
+  <div class="preco" id="comprar">
+    <div>MEI em Dia + planilha de faturamento</div>
+    <div class="valor">R$ 27</div>
+    <div class="mini">pagamento único · acesso imediato ao PDF e à planilha</div>
+    <a class="cta" href="#comprar" data-checkout data-goatcounter-click="clique-comprar-mei">Comprar agora</a>
+    <div class="mini">Pagamento seguro pela Kiwify (Pix, cartão ou boleto). Não gostou? Peça o reembolso em até 7 dias.</div>
+  </div>
+
+  <div class="box info"><b>Também da Passo Certo:</b> o <a href="../antigolpe/" data-goatcounter-click="cross-mei-antigolpe">Guia Antigolpe da Família</a> explica os golpes mais comuns do celular e o que fazer se alguém cair. E o <a href="../celular/" data-goatcounter-click="cross-mei-celular">Celular Sem Mistério</a> ensina o básico do celular em letra grande.</div>
+
+  <h2>Leia grátis</h2>
+  <ul class="lista">
+    <li><a href="declaracao-anual-mei-passo-a-passo/">Declaração anual do MEI: passo a passo</a></li>
+    <li><a href="como-emitir-nota-fiscal-mei-emissor-nacional/">Como emitir nota fiscal de MEI no Emissor Nacional</a></li>
+    <li><a href="das-mei-atrasado-o-que-fazer/">DAS do MEI atrasado: o que fazer</a></li>
+    <li><a href="conta-gov-br-prata-ouro/">Como deixar a conta gov.br prata ou ouro</a></li>
+    <li><a href="golpes-contra-mei/">Golpes contra MEI: como reconhecer</a></li>
+  </ul>
+
+  <h2>Perguntas</h2>
+  <details><summary>Como recebo o guia?</summary><p>Logo depois do pagamento você recebe o acesso por e-mail e pode baixar o PDF e a planilha. Dá para ler no celular ou imprimir.</p></details>
+  <details><summary>Substitui um contador?</summary><p>Não. O guia explica as obrigações básicas do MEI para quem quer cuidar delas sozinho. Em casos diferentes ou complicados (por exemplo, se você passou do limite de faturamento), procure um contador ou o Sebrae.</p></details>
+  <details><summary>Vocês são do governo ou do Sebrae?</summary><p>Não. É um material educativo independente, sem ligação com a Receita Federal, o Sebrae ou o governo. O guia sempre indica os sites oficiais e gratuitos.</p></details>
+  <details><summary>Preciso pagar algo além do guia?</summary><p>Não. Gerar o DAS, fazer a declaração e emitir nota no site oficial é gratuito. Você paga só os impostos do MEI, direto para o governo.</p></details>
+  <details><summary>As informações estão atualizadas?</summary><p>Foram conferidas em dezembro de 2026, incluindo a nova lei de outubro de 2026 sobre o limite e o perdão de dívidas. Valores como o do DAS mudam todo janeiro, e o guia ensina onde conferir.</p></details>
+  <details><summary>A planilha funciona no celular?</summary><p>Sim. Ela abre no Excel, no Google Planilhas e em aplicativos de planilha do celular.</p></details>
+</main>
+
+<footer><div class="wrap">
+  Passo Certo · guias simples para o dia a dia. Material educativo independente, sem ligação com a Receita Federal, o Sebrae ou o governo. Não substitui um contador. Informações conferidas em dezembro de 2026.
+</div></footer>
+
+<script>
+  // Link de checkout ainda não criado: preencher depois com o link da Kiwify (ex.: "https://pay.kiwify.com.br/xxxx").
+  var CHECKOUT = "https://pay.kiwify.com.br/hMZI6Yl";
+  if (CHECKOUT) document.querySelectorAll("[data-checkout]").forEach(function (a) { a.href = CHECKOUT; });
+</script>
+<script data-goatcounter="https://fichinha.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
