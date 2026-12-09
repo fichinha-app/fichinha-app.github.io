@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle de encomendas de doces e salgados: como organizar pedidos</title>
+<meta name="description" content="Como anotar encomendas, cobrar sinal e montar a lista de produção do dia. Com mini-ferramenta grátis no navegador: nada é enviado.">
+<link rel="canonical" href="https://fichinha-app.github.io/controle-de-encomendas/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#c2410c">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Planilha Fichinha">
+<meta property="og:title" content="Controle de encomendas de doces e salgados: como organizar pedidos">
+<meta property="og:description" content="Como anotar encomendas, cobrar sinal e montar a lista de produção do dia. Com mini-ferramenta grátis no navegador: nada é enviado.">
+<meta property="og:url" content="https://fichinha-app.github.io/controle-de-encomendas/">
+<meta property="og:image" content="https://fichinha-app.github.io/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Controle de encomendas de doces e salgados: como organizar pedidos">
+<meta name="twitter:description" content="Como anotar encomendas, cobrar sinal e montar a lista de produção do dia. Com mini-ferramenta grátis no navegador: nada é enviado.">
+<meta name="twitter:image" content="https://fichinha-app.github.io/capa.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Controle de encomendas de doces e salgados: como organizar pedidos", "description": "Como anotar encomendas, cobrar sinal e montar a lista de produção do dia. Com mini-ferramenta grátis no navegador: nada é enviado.", "inLanguage": "pt-BR", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://fichinha-app.github.io/controle-de-encomendas/", "image": "https://fichinha-app.github.io/capa.png", "author": {"@type": "Organization", "name": "Planilha Fichinha", "url": "https://fichinha-app.github.io/"}, "publisher": {"@type": "Organization", "name": "Planilha Fichinha", "url": "https://fichinha-app.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "HowTo", "name": "Como organizar encomendas de doces e salgados", "description": "Passo a passo para anotar pedidos, cobrar sinal e montar a lista de produção.", "inLanguage": "pt-BR", "step": [{"@type": "HowToStep", "name": "Anote os dados essenciais", "text": "Registre cliente, telefone, produto, quantidade, valor, data de entrega e forma de pagamento."}, {"@type": "HowToStep", "name": "Cobre um sinal", "text": "Combine um sinal para confirmar o pedido e registre quanto já foi pago."}, {"@type": "HowToStep", "name": "Atualize o status", "text": "Separe orçado, confirmado, em produção, entregue e cancelado."}, {"@type": "HowToStep", "name": "Monte a lista de produção", "text": "Some as quantidades de cada produto por data de entrega."}]}
+</script>
+<style>
+:root{--bg:#fbf6ef;--surface:#fff;--ink:#2a1f17;--muted:#6f5f52;--line:#eadfd2;--accent:#c2410c;--accent-ink:#fff;--soft:#fde8d7;--good:#15803d;--warn:#9a3f08}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,7vw,3rem);font-weight:800}
+h2{font-size:clamp(1.5rem,5vw,2rem);font-weight:800}
+h3{font-size:1.1rem}
+p{margin:0 0 .8em}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+section{padding:36px 0}
+.muted{color:var(--muted)}
+.logo{font-family:Georgia,serif;font-weight:800;font-size:1.35rem;padding:14px 0}
+.logo span{color:var(--accent)}
+.btn{display:inline-block;font:inherit;font-weight:700;text-decoration:none;text-align:center;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:13px 22px;border-radius:999px;cursor:pointer;min-height:48px}
+.btn:hover{filter:brightness(.92)}
+.btn.sec{background:var(--surface);color:var(--accent)}
+.btn.block{display:block;width:100%}
+:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+.hero{display:grid;gap:22px;align-items:center;padding-top:8px}
+.hero img{width:100%;height:auto;max-width:420px;border-radius:18px;border:1px solid var(--line);justify-self:center}
+.lead{font-size:1.1rem;color:var(--muted)}
+.price-line{font-size:.95rem;color:var(--muted);margin:10px 0 0}
+.price-line b{color:var(--ink);font-size:1.15rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+.row{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-bottom:12px}
+.row .full{grid-column:1/-1}
+label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:4px}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid #cdbfb0;border-radius:10px;padding:10px;width:100%;min-width:0;min-height:44px}
+.calc{border:2px solid var(--accent)}
+.chips{display:grid;gap:10px;grid-template-columns:1fr;margin-top:10px}
+.chip{background:var(--soft);border-radius:12px;padding:12px}
+.chip small{display:block;color:var(--muted)}
+.chip b{font-size:1.35rem}
+.warn{color:var(--warn);font-weight:600;margin-top:8px}
+.cta-box{margin-top:18px;background:var(--soft);border-radius:14px;padding:16px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{background:var(--accent);color:#fff;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+td.k{font-weight:700}
+ul.ok{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.ok li{padding-left:28px;position:relative}
+ul.ok li::before{content:"\2713";position:absolute;left:0;color:var(--good);font-weight:800}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 60px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+details p{color:var(--muted)}
+.final{text-align:center;background:var(--soft);border-radius:20px;padding:32px 16px}
+footer{color:var(--muted);font-size:.85rem;padding:24px 0 40px;border-top:1px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1}
+@media(min-width:700px){
+  .hero{grid-template-columns:1.2fr 1fr}
+  .row{grid-template-columns:repeat(3,1fr)}
+  .chips{grid-template-columns:repeat(3,1fr)}
+  .grid.c2{grid-template-columns:1fr 1fr}
+  section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.guides{padding:12px 0 8px}.guides h2{font-size:1.2rem}.guides ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.guides a{font-weight:600}@media(min-width:700px){.guides ul{grid-template-columns:repeat(3,1fr)}}
+
+.crumb{font-size:.85rem;color:var(--muted);padding:0 0 6px}
+.crumb a{color:var(--muted)}
+article{padding:12px 0 36px;max-width:760px}
+article h1{margin-bottom:.4em}
+article h2{margin-top:1.6em;font-size:clamp(1.3rem,4.5vw,1.6rem)}
+article li{margin-bottom:.4em}
+.formula{background:var(--soft);border-radius:12px;padding:12px 14px;font-weight:700;overflow-wrap:anywhere}
+.small{font-size:.85rem}
+.more{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.more a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600;text-decoration:none}
+.guides{padding:12px 0 8px}
+.guides h2{font-size:1.2rem}
+.guides ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.guides a{font-weight:600}
+@media(min-width:700px){.more{grid-template-columns:1fr 1fr}.guides ul{grid-template-columns:repeat(3,1fr)}}
+.rm{font:inherit;background:none;border:0;color:var(--accent);cursor:pointer;text-decoration:underline;min-height:44px;padding:0 6px}
+.tool .btn{width:100%}
+.soon{margin-top:14px;background:var(--surface);border:1px dashed var(--accent);border-radius:14px;padding:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo"><a href="../" style="text-decoration:none;color:inherit">fich<span>inha</span></a></div>
+  <main>
+  <article>
+    <p class="crumb"><a href="../">Início</a> / Guias grátis</p>
+    <h1>Controle de encomendas de doces e salgados: como organizar pedidos</h1>
+    <p class="lead">Quem vende doce e salgado sob encomenda quase sempre começa anotando no caderno ou no WhatsApp. Funciona até o dia em que dois pedidos caem na mesma data e ninguém lembra quanto cada cliente já pagou. Veja como organizar, e use a ferramenta grátis logo abaixo.</p>
+
+    <h2>Como anotar um pedido sem esquecer nada</h2>
+    <p>Cada pedido precisa responder a sete perguntas. Se alguma ficar em branco, é aí que nascem os erros de entrega e de cobrança.</p>
+    <ul class="ok">
+      <li><b>Quem:</b> nome do cliente e telefone, para confirmar detalhes na véspera.</li>
+      <li><b>O quê:</b> produto e sabor, por exemplo &quot;brigadeiro gourmet&quot; e não só &quot;docinho&quot;.</li>
+      <li><b>Quanto:</b> quantidade e valor unitário. O total é quantidade vezes valor.</li>
+      <li><b>Quando:</b> data (e horário) de entrega ou retirada. Anote também a data em que o pedido foi feito.</li>
+      <li><b>Como paga:</b> Pix, dinheiro ou cartão, e quanto já foi pago.</li>
+      <li><b>Situação:</b> orçado, confirmado, em produção, entregue ou cancelado.</li>
+      <li><b>Detalhes:</b> alergias, embalagem, cartão com recado, endereço.</li>
+    </ul>
+    <p style="margin-top:12px">Escreva o nome do produto sempre do mesmo jeito. &quot;Coxinha&quot;, &quot;coxinha de frango&quot; e &quot;coxinhas&quot; viram três itens diferentes na hora de somar.</p>
+
+    <h2>Como cobrar sinal sem constranger o cliente</h2>
+    <p>O sinal é um pagamento adiantado que garante o pedido. Você compra ingredientes e reserva o dia pensando naquele cliente, então é justo que ele também assuma um compromisso. Um combinado simples costuma bastar: &quot;para reservar a data, peço um sinal; o restante é na entrega&quot;.</p>
+    <p>O percentual é decisão sua. Muita gente usa entre 30% e 50%, e pedidos maiores ou sob medida pedem sinal maior, já que os ingredientes são comprados só para eles. Avise antes se o sinal não é devolvido em caso de desistência, e anote a regra na conversa para evitar mal-entendido. Registre sempre o valor recebido: o saldo a receber é o total menos o sinal.</p>
+
+    <h2>Como montar a lista de produção do dia</h2>
+    <p>A lista de produção responde &quot;o que eu preciso fazer hoje?&quot;. Pegue todos os pedidos confirmados com entrega naquela data e some a quantidade de cada produto. Se três clientes pediram 100, 50 e 30 brigadeiros, você faz 180, não três lotes separados.</p>
+    <p>Com a lista pronta, ficam fáceis a lista de compras, a ordem de preparo (o que precisa descansar ou gelar vem primeiro) e a decisão de aceitar ou não mais um pedido para aquela data. Olhe também o que já foi pago para saber quanto ainda vai receber na entrega.</p>
+
+    <h2>Teste a ferramenta: lista de produção e total a receber</h2>
+    <div class="card calc tool" id="tool">
+      <form id="f" onsubmit="return false">
+        <div class="row">
+          <div class="full"><label for="t-prod">Produto</label><input id="t-prod" type="text" placeholder="Ex.: brigadeiro gourmet" autocomplete="off"></div>
+          <div><label for="t-qtd">Quantidade</label><input id="t-qtd" type="text" inputmode="numeric" placeholder="100"></div>
+          <div><label for="t-val">Valor unitário (R$)</label><input id="t-val" type="text" inputmode="decimal" placeholder="2,50"></div>
+          <div><label for="t-data">Data de entrega</label><input id="t-data" type="date"></div>
+          <div><label for="t-sinal">Sinal pago (R$)</label><input id="t-sinal" type="text" inputmode="decimal" placeholder="0"></div>
+        </div>
+        <button type="submit" class="btn" id="t-add">Adicionar pedido</button>
+        <p class="warn" id="t-err" role="alert" hidden></p>
+      </form>
+      <h3 style="margin-top:18px">Pedidos anotados</h3>
+      <div id="t-list" aria-live="polite"></div>
+      <div class="row" style="margin-top:14px"><div class="full"><label for="t-dia">Ver produção do dia</label><input id="t-dia" type="date"></div></div>
+      <div id="t-out" aria-live="polite"></div>
+      <p class="muted small" style="margin:10px 0 0">Nada é enviado. Os pedidos ficam só neste navegador, quando ele permite, e somem se você limpar os dados do site.</p>
+      <button type="button" class="btn sec" id="t-clear" style="margin-top:10px">Apagar tudo</button>
+    </div>
+
+    <h2>Perguntas rápidas</h2>
+    <details><summary>Preciso anotar todo pedido, mesmo de conhecido?</summary><p>Sim. É com conhecido que o combinado mais se perde, e anotar leva menos de um minuto.</p></details>
+    <details><summary>Quando o pedido vira &quot;confirmado&quot;?</summary><p>Quando o cliente aceitou o valor e a data e, se você cobra sinal, quando o sinal chegou.</p></details>
+    <details><summary>Caderno, WhatsApp ou planilha?</summary><p>Qualquer um serve no começo. A planilha ganha quando os pedidos passam de poucos por semana, porque soma e filtra por você.</p></details>
+
+    <h2>Quer fazer as contas de preço antes de aceitar pedidos?</h2>
+    <div class="cta-box">
+      <p style="margin:0 0 10px">Antes de organizar pedidos, é preciso saber se o preço combinado cobre o custo. A <b>Planilha Fichinha</b> é uma planilha de <b>precificação</b>: calcula o custo de cada receita (ingredientes, custos fixos e o seu tempo) e o preço de venda direta, na maquininha e no app de entrega. Ela <b>não controla pedidos</b>. Pagamento único de R$ 17,90, sem mensalidade.</p>
+      <a class="btn block" id="cta-pay" href="https://pay.kiwify.com.br/b70Yt20" target="_blank" rel="noopener">Quero a planilha de precificação por R$ 17,90</a>
+    </div>
+    <div class="soon">
+      <h3>Quer uma planilha de controle de encomendas?</h3>
+      <p class="small muted" style="margin:0 0 10px">Estamos avaliando uma planilha de controle de encomendas, ainda sem data e sem preço, e não há lançamento confirmado. Se você teria interesse, clique no botão. Ele não pede e-mail nem outros dados seus e não garante aviso de lançamento; só contamos o clique, de forma anônima.</p>
+      <button type="button" class="btn sec" id="quero" data-goatcounter-click="quero-encomendas">Tenho interesse</button>
+      <p id="quero-msg" class="small" style="margin:10px 0 0" role="status" hidden>Obrigado pelo interesse! Não pedimos seus dados; volte em breve para ver novidades.</p>
+    </div>
+    <section style="padding:24px 0 0">
+      <h2>Leia também</h2>
+      <ul class="more"><li><a href="../como-precificar-brigadeiro/">Como precificar brigadeiro e docinho: passo a passo</a></li><li><a href="../quanto-cobrar-cento-de-salgado/">Quanto cobrar no cento de salgado: frito ou congelado</a></li><li><a href="../quanto-cobrar-bolo-de-pote/">Quanto cobrar no bolo de pote: custo, rendimento e lucro</a></li><li><a href="../ficha-tecnica-de-receita/">Ficha técnica de receita: o que é e como fazer</a></li><li><a href="../preco-de-marmita/">Preço de marmita: direto ou no app de entrega</a></li><li><a href="../#calculadora">Calculadora grátis com os três canais de venda</a></li></ul>
+    </section>
+  </article>
+  </main>
+  <footer>Planilha Fichinha. Os valores deste guia são exemplos, não promessa de resultado. Percentuais de sinal são práticas comuns, não regra: combine com seus clientes o que funciona para você.</footer>
+</div>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var fmt=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+  var KEY='fichinha-encomendas-v1',orders=[];
+  function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(v))orders=v.filter(function(o){return o&&typeof o.p==='string'&&isFinite(o.q)&&isFinite(o.v)&&isFinite(o.s)&&typeof o.d==='string'})}catch(_){orders=[]}}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(orders))}catch(_){}}
+  function money(id){var s=String($(id).value).trim();if(s==='')return 0;var v=parseFloat(s.replace(',','.'));return isFinite(v)?v:NaN}
+  function brDate(iso){var p=iso.split('-');return p.length===3?p[2]+'/'+p[1]+'/'+p[0]:iso}
+  function td(t,cls){var e=document.createElement('td');e.textContent=t;if(cls)e.className=cls;return e}
+  function table(heads){var t=document.createElement('table'),h=document.createElement('thead'),r=document.createElement('tr');heads.forEach(function(x){var th=document.createElement('th');th.textContent=x;r.appendChild(th)});h.appendChild(r);t.appendChild(h);return t}
+  function wrapT(t,label){var w=document.createElement('div');w.className='tablewrap';w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label',label);w.appendChild(t);return w}
+  function renderList(){
+    var box=$('t-list');box.textContent='';
+    if(!orders.length){var p=document.createElement('p');p.className='muted';p.textContent='Nenhum pedido ainda. Adicione o primeiro acima.';box.appendChild(p);return}
+    var t=table(['Produto','Qtd','Entrega','Total','Sinal','']),b=document.createElement('tbody');
+    orders.slice().sort(function(a,c){return a.d<c.d?-1:a.d>c.d?1:0}).forEach(function(o){
+      var r=document.createElement('tr');
+      r.appendChild(td(o.p));r.appendChild(td(String(o.q)));r.appendChild(td(brDate(o.d)));r.appendChild(td(fmt.format(o.q*o.v)));r.appendChild(td(fmt.format(o.s)));
+      var c=document.createElement('td'),bt=document.createElement('button');bt.type='button';bt.className='rm';bt.textContent='Remover';bt.setAttribute('aria-label','Remover pedido de '+o.p);
+      bt.addEventListener('click',function(){orders=orders.filter(function(x){return x!==o});save();render()});
+      c.appendChild(bt);r.appendChild(c);b.appendChild(r)});
+    t.appendChild(b);box.appendChild(wrapT(t,'Pedidos anotados'));
+  }
+  function renderOut(){
+    var out=$('t-out'),day=$('t-dia').value;out.textContent='';
+    if(!day){var p=document.createElement('p');p.className='muted';p.textContent='Escolha uma data para ver a lista de produção.';out.appendChild(p);return}
+    var sum={},order=[],total=0,paid=0,n=0;
+    orders.forEach(function(o){if(o.d!==day)return;n++;var k=o.p.toLowerCase();if(!(k in sum)){sum[k]={name:o.p,q:0};order.push(k)}sum[k].q+=o.q;total+=o.q*o.v;paid+=o.s});
+    if(!n){var p2=document.createElement('p');p2.className='muted';p2.textContent='Nenhum pedido para '+brDate(day)+'.';out.appendChild(p2);return}
+    var h=document.createElement('h3');h.textContent='Produção de '+brDate(day);out.appendChild(h);
+    var t=table(['Produto','Fazer']),b=document.createElement('tbody');
+    order.forEach(function(k){var r=document.createElement('tr');r.appendChild(td(sum[k].name));r.appendChild(td(String(sum[k].q),'k'));b.appendChild(r)});
+    t.appendChild(b);out.appendChild(wrapT(t,'Lista de produção do dia'));
+    var chips=document.createElement('div');chips.className='chips';
+    [['Total dos pedidos',total],['Sinais já pagos',paid],['Total a receber',Math.max(0,total-paid)]].forEach(function(x){
+      var c=document.createElement('div');c.className='chip';var s=document.createElement('small');s.textContent=x[0];var bb=document.createElement('b');bb.textContent=fmt.format(x[1]);c.appendChild(s);c.appendChild(bb);chips.appendChild(c)});
+    out.appendChild(chips);
+  }
+  function render(){renderList();renderOut()}
+  function err(m){var e=$('t-err');e.textContent=m;e.hidden=!m}
+  $('f').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var p=$('t-prod').value.trim(),q=parseFloat(String($('t-qtd').value).replace(',','.')),v=money('t-val'),s=money('t-sinal'),d=$('t-data').value;
+    if(!p)return err('Escreva o produto.');
+    if(!(q>0))return err('Informe a quantidade (maior que zero).');
+    if(!(v>=0))return err('Informe o valor unitário, por exemplo 2,50.');
+    if(!(s>=0))return err('O sinal precisa ser um valor válido, ou deixe em branco.');
+    if(!d)return err('Escolha a data de entrega.');
+    err('');orders.push({p:p,q:q,v:v,s:s,d:d});save();
+    $('t-dia').value=d;['t-prod','t-qtd','t-val','t-sinal'].forEach(function(i){$(i).value=''});$('t-prod').focus();render();
+  });
+  $('t-dia').addEventListener('input',renderOut);$('t-dia').addEventListener('change',renderOut);
+  $('t-clear').addEventListener('click',function(){orders=[];save();render()});
+  $('quero').addEventListener('click',function(){$('quero-msg').hidden=false;this.disabled=true});
+  load();render();
+})();
+</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.kiwify"]');if(a){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'seo-cta-controle-de-encomendas',title:'seo-cta-controle-de-encomendas',event:true})}catch(_){}}});</script>
+<script data-goatcounter="https://fichinha.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
